@@ -1,0 +1,2 @@
+# No third-party Python dependencies.
+# Runtime requirements: Python >= 3.8 and Node.js >= 22 (WebSocket bridge).

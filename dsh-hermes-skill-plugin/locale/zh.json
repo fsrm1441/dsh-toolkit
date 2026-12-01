@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Hermes 技能",
+    "description": "Discover Hermes Agent skills as a read-only DSH skill provider, with a Settings inventory and diagnostics.",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

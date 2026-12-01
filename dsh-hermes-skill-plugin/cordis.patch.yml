@@ -1,0 +1,3 @@
+- insert:
+    - id: hermes-skill
+      name: '@local/dsh-hermes-skill'

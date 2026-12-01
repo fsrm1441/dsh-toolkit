@@ -1,0 +1,3 @@
+- insert:
+    - id: powershell-console
+      name: '@local/dsh-powershell'

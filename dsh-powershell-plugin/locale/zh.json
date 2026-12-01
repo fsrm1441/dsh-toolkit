@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PowerShell 控制台",
+    "description": "在本机执行 PowerShell 命令：既可让 Agent 直接调用，也可在设置页手动运行。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,12 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="session-overview-card" x1="6" y1="6.5" x2="30" y2="29.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FB2EE" />
+      <stop offset="1" stop-color="#3E58D6" />
+    </linearGradient>
+  </defs>
+  <rect x="5.5" y="6.5" width="25" height="23" rx="4.5" fill="url(#session-overview-card)" />
+  <rect x="11" y="16.6" width="3.6" height="7.4" rx="1.2" fill="#FFFFFF" fill-opacity="0.72" />
+  <rect x="16.2" y="13.2" width="3.6" height="10.8" rx="1.2" fill="#FFFFFF" />
+  <rect x="21.4" y="15.2" width="3.6" height="8.8" rx="1.2" fill="#FFFFFF" fill-opacity="0.86" />
+</svg>

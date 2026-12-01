@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "技能",
+    "description": "在设置中浏览和编辑项目或用户技能，并允许 Agent 通过 skill_manage 工具管理同一批文件。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

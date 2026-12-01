@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session overview",
+    "description": "Adds an Overview tab to the session View row beside Chat. It summarizes the session's model route, completed turns and steps, model and tool time, whole-session token usage with cache hits, output throughput, and the current context estimate. Open it from the View row in the session header. Activity and token totals cover the whole durable log, so paging and compaction do not change them; the context figure is a live estimate. The plugin makes no requests and stores nothing."
+  }
+}

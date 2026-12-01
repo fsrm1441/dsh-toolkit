@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chrome-mcp"
+version = "0.1.0"
+description = "MCP stdio server that drives Google Chrome over the Chrome DevTools Protocol"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+chrome-mcp = "chrome_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["chrome_mcp*"]

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PowerShell console",
+    "description": "Run PowerShell commands on this host, both as an agent tool and from a Settings page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

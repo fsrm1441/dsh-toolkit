@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skills",
+    "description": "Browse and edit project or user skills from Settings, and let the agent manage the same files through the skill_manage tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}
